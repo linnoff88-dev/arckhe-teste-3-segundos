@@ -35,8 +35,8 @@ kit/teste.py       la persona desconocida, la comparación y el antes y el despu
 kit/comum.py       la conversación nueva mediante la suscripción, sin clave de API ni instrucciones personales
 kit/pronto.py      verifica el equipo y qué IA responden
 kit/__main__.py    los comandos
-skill/teste-3-segundos/SKILL.md   el paso a paso para Codex o Claude Code
-exemplo/           14 piezas de INEMA, con las respuestas de las dos rondas
+skill/arckhe-teste-3-segundos/SKILL.md   el paso a paso para Codex o Claude Code
+exemplo/           14 piezas de ARCKHÉ AI, con las respuestas de las dos rondas
 tests/test_kit.py  20 pruebas que no consumen cuota
 trabalho/          tus pruebas (fuera de git)
 ```
@@ -45,7 +45,7 @@ trabalho/          tus pruebas (fuera de git)
 
 ### Paso 1: descargar y probar ⚙️
 ```bash
-git clone https://github.com/inematds/teste-3-segundos && cd teste-3-segundos
+git clone https://github.com/linnoff88-dev/arckhe-teste-3-segundos && cd teste-3-segundos
 python3 -m unittest
 python3 -m kit pronto
 ```
@@ -113,4 +113,4 @@ Ejecuta el kit cuando tengas una pieza para probar. Los archivos JSON que guarda
 
 - Cambia la primera línea de la pregunta para simular a alguien de tu público («eres una abuela que usa el celular para hablar con su familia»).
 - Prueba el asunto del correo y el nombre del producto con `--texto`.
-- Para armar el video completo, consulta [Estilo Viral](https://github.com/inematds/estilo-viral).
+- Para armar el video completo, consulta [Estilo Viral](https://github.com/linnoff88-dev/estilo-viral).

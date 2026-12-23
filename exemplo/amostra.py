@@ -1,4 +1,4 @@
-"""A amostra do INEMA. A lista e o que cada peça quis dizer foram escritos ANTES de rodar (veja o git log).
+"""A amostra do ARCKHÉ AI. A lista e o que cada peça quis dizer foram escritos ANTES de rodar (veja o git log).
 A frase sai do README de cada projeto e é a mesma no antes e no depois.
 Uso, da raiz do repositório: python3 -m exemplo.amostra [pasta de saída]   (gasta cota: 4 chamadas por peça)"""
 import sys
@@ -10,7 +10,7 @@ from kit import teste
 from kit.comum import gravar
 
 P = Path(__file__).parent / "pecas"
-PARES = {   # páginas e frases do INEMA que foram reescritas depois de uma crítica
+PARES = {   # páginas e frases do ARCKHÉ AI que foram reescritas depois de uma crítica
     "ia-sem-estrago": ("pagina", "Você deixa a IA (Claude Code) trabalhar sozinha sem que ela apague ou estrague o que não tem volta."),
     "inemaccbot": ("pagina", "Este kit instala num servidor um bot de Telegram que produz vídeos, com os sistemas de vídeo já prontos."),
     "dez-dimensoes": ("pagina", "Esta página mostra o que é certo e o que é errado no vídeo das 10 dimensões que viralizou."),

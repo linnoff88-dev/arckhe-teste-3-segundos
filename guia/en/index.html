@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="../../capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Teste dos 3 Segundos — can a stranger understand your content?</title>
 <meta name="description" content="You know what you meant when you made it. Before you post a video, cover image, ad, or page, find out what a stranger gets from it in 3 seconds. Free kit.">
 <meta property="og:title" content="Teste dos 3 Segundos: can a stranger understand your content?">
-<meta property="og:description" content="Find out before you post. Free at inema.club.">
-<meta property="og:image" content="https://inematds.github.io/teste-3-segundos/guia/assets/banner-en.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/teste-3-segundos/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/teste-3-segundos/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/teste-3-segundos/guia/es/">
+<meta property="og:description" content="Find out before you post. Free at arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-teste-3-segundos/guia/assets/banner-en.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-teste-3-segundos/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-teste-3-segundos/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-teste-3-segundos/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -18,18 +19,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -298,7 +299,7 @@
 .im dt{font:700 .88rem Sora,sans-serif;color:var(--mut)}.im dd{margin:0;font-size:.95rem}
 .im .x{border-color:#ef4444}
 .vi .fita{position:relative}
-.vi .fita i{position:absolute;bottom:0;height:5px;width:33.34%;background:#FACC15;transform:scaleX(0);transform-origin:left;transition:transform 1s linear}
+.vi .fita i{position:absolute;bottom:0;height:5px;width:33.34%;background:#6C67BD;transform:scaleX(0);transform-origin:left;transition:transform 1s linear}
 .vi .fita i:nth-of-type(2){left:33.33%}.vi .fita i:nth-of-type(3){left:66.66%}
 .vi .fita i.on{transform:none}
 .vi .tp{display:flex;justify-content:space-between;margin:8px 0 0;font:700 .8rem Sora,sans-serif;color:var(--mut)}
@@ -312,9 +313,7 @@
   <span class="marca">
     <a class="logo" href="#top">⏱️ Teste dos 3 Segundos</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-teste-3-segundos" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Sections"><a href="#jeitos">4 formats</a><a href="#importantes">Questions</a><a href="#comecar">In practice</a><a href="#prova">Measured</a></nav>
   <span class="lang" aria-label="Language"><a href="../">PT</a><a class="on" aria-current="true" href="./">EN</a><a href="../es/">ES</a></span>
@@ -413,7 +412,7 @@
 
 <section id="jeitos"><div class="wrap">
 <p class="kicker">The 4 samples</p>
-<h2>Four real tests with INEMA samples</h2>
+<h2>Four real tests with ARCKHÉ AI samples</h2>
 <p class="sub">We tested our own material and included the examples that failed.</p>
 <div class="jeitos-l">
 <article class="jeito-l">
@@ -447,7 +446,7 @@
 <p class="num">Sample 3</p>
 <h3>Video</h3>
 <p class="bom">Checks just the opening, with the sound off.</p>
-<p>For the first version of the test, we used two AI models to review four versions of one of our videos. Every review got the topic right. The models still flagged blank phone screens and an unexplained "0." Even a video that passes the test can have things to fix. You can see the responses in the <a href="https://github.com/inematds/estilo-viral/tree/main/exemplo/revisao" target="_blank" rel="noopener">kit where the test started</a>.</p>
+<p>For the first version of the test, we used two AI models to review four versions of one of our videos. Every review got the topic right. The models still flagged blank phone screens and an unexplained "0." Even a video that passes the test can have things to fix. You can see the responses in the <a href="https://github.com/linnoff88-dev/arckhe-estilo-viral/tree/main/exemplo/revisao" target="_blank" rel="noopener">kit where the test started</a>.</p>
 <p class="analogia">Like in everyday life: You're flipping channels. You decide whether to keep watching before the scene ends.</p>
 <ul class="chips"><li>four frames, in order</li><li>no sound</li></ul>
 </div>
@@ -568,13 +567,13 @@
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copy the prompt</span></button>
 </div>
-<pre id="pedidoTxt">Read the https://github.com/inematds/teste-3-segundos repository, including the README and the skill at skill/teste-3-segundos/SKILL.md. Explain in plain language what the kit does and what it doesn't promise. Don't install or change anything until I say yes. Once I say yes, download the kit to a folder on my computer and run the command that checks whether everything is ready (python3 -m kit pronto). If Python, FFmpeg, or my AI's command-line tool (codex or claude) is missing, explain what I need in one sentence. Ask before installing it and tell me how to sign in to my account. When the kit says it's ready, ask me for my content (a video, an image, a screenshot of the top of a page, or a sentence). Ask me to say in one sentence what the viewer should understand. Run the test and tell me in plain language what a first-time viewer understood, what confused them, and what they missed. If the content doesn't pass, suggest one fix at a time. Wait for my revision, then compare it with the original. Don't change my sentence about what I meant just to make the content pass. Don't publish anything. The kit replies in Portuguese, so translate everything for me.</pre>
+<pre id="pedidoTxt">Read the https://github.com/linnoff88-dev/arckhe-teste-3-segundos repository, including the README and the skill at skill/arckhe-teste-3-segundos/SKILL.md. Explain in plain language what the kit does and what it doesn't promise. Don't install or change anything until I say yes. Once I say yes, download the kit to a folder on my computer and run the command that checks whether everything is ready (python3 -m kit pronto). If Python, FFmpeg, or my AI's command-line tool (codex or claude) is missing, explain what I need in one sentence. Ask before installing it and tell me how to sign in to my account. When the kit says it's ready, ask me for my content (a video, an image, a screenshot of the top of a page, or a sentence). Ask me to say in one sentence what the viewer should understand. Run the test and tell me in plain language what a first-time viewer understood, what confused them, and what they missed. If the content doesn't pass, suggest one fix at a time. Wait for my revision, then compare it with the original. Don't change my sentence about what I meant just to make the content pass. Don't publish anything. The kit replies in Portuguese, so translate everything for me.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
 <div class="bloco"><h3>Want to try it without installing anything?</h3><p class="mut">Show your content to someone who's never seen it for 3 seconds. Hide it and ask what it's about, who it's for, and what they'd get out of it. Don't explain anything beforehand. It's the same test with a real person.</p></div>
-<div class="bloco"><h3>Where can you download it?</h3><p class="mut">The AI downloads the kit when you use the prompt above. There's no installer. The repository is at <a href="https://github.com/inematds/teste-3-segundos" target="_blank" rel="noopener">github.com/inematds/teste-3-segundos</a>.</p></div>
-<div class="bloco"><h3>Are you technical?</h3><p class="mut">You'll find the commands and files in the <a href="https://github.com/inematds/teste-3-segundos/blob/main/README.en.md" target="_blank" rel="noopener">README</a>. To build it from scratch, see the <a href="https://github.com/inematds/teste-3-segundos/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+<div class="bloco"><h3>Where can you download it?</h3><p class="mut">The AI downloads the kit when you use the prompt above. There's no installer. The repository is at <a href="https://github.com/linnoff88-dev/arckhe-teste-3-segundos" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-teste-3-segundos</a>.</p></div>
+<div class="bloco"><h3>Are you technical?</h3><p class="mut">You'll find the commands and files in the <a href="https://github.com/linnoff88-dev/arckhe-teste-3-segundos/blob/main/README.en.md" target="_blank" rel="noopener">README</a>. To build it from scratch, see the <a href="https://github.com/linnoff88-dev/arckhe-teste-3-segundos/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">playbook</a>.</p></div>
 </div>
 </div></div></section>
 
@@ -592,7 +591,7 @@
 <p class="kicker">Measured</p>
 <h2>What we tested and how it scored</h2>
 <div class="numeros">
-<div class="numero"><b>14</b><span>INEMA items tested on December 23, 2026: 8 page headers, 4 banners, and 2 sentences. We finalized the list before testing.</span></div>
+<div class="numero"><b>14</b><span>ARCKHÉ AI items tested on December 23, 2026: 8 page headers, 4 banners, and 2 sentences. We finalized the list before testing.</span></div>
 <div class="numero"><b>6 out of 14</b><span>failed, including a banner that’s still live.</span></div>
 <div class="numero"><b>3 out of 5</b><span>before-and-after pairs improved. In each case, the number of strangers who understood the message went from 0 to 2. One already passed before the update. Another still failed after we redid it.</span></div>
 <div class="numero"><b>14 out of 14</b><span>results stayed the same when we repeated the test. Just one of the 28 individual readings came back with a different answer.</span></div>
@@ -609,24 +608,24 @@
 <details><summary>What if the AI doesn’t respond?</summary><p>The result is marked “NÃO TESTADO” (not tested). A missing response never counts as a pass.</p></details>
 <details><summary>Can I test a client’s material?</summary><p>Yes, if you have permission. The material goes to the AI you already use and is subject to your account’s privacy rules.</p></details>
 <details><summary>My audience is technical. Will the test still help?</summary><p>Yes, with some judgment. A fresh reader may be unfamiliar with terms from your field. Say who the material is for in your one-sentence description. Keep that audience in mind when you review what confused the reader.</p></details>
-<details><summary>What other INEMA kits work well with this one?</summary><p>The test started as part of <a href="https://inematds.github.io/estilo-viral/guia/en/">Estilo Viral</a>, which puts together a whole video in a style you admire. Here, you can use the test on any material.</p></details>
+<details><summary>What other ARCKHÉ AI kits work well with this one?</summary><p>The test started as part of <a href="https://linnoff88-dev.github.io/arckhe-teste-3-segundos/guia/en/">Estilo Viral</a>, which puts together a whole video in a style you admire. Here, you can use the test on any material.</p></details>
 </div>
 </div></div></section>
 
 <section class="fecho"><div class="wrap">
 <h2>Which piece of your content would a stranger struggle to understand today?</h2>
-<p>The Teste dos 3 Segundos kit is free to use online at inema.club.</p>
+<p>The Teste dos 3 Segundos kit is free to use online at arckhe.</p>
 <div class="cta"><a class="btn" href="#comecar">Copy the prompt and get started</a></div>
-<p class="tresv"><a href="https://github.com/inematds/teste-3-segundos/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">Build from scratch (playbook)</a> · <a href="https://github.com/inematds/teste-3-segundos" target="_blank" rel="noopener">The kit on GitHub</a></p>
+<p class="tresv"><a href="https://github.com/linnoff88-dev/arckhe-teste-3-segundos/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">Build from scratch (playbook)</a> · <a href="https://github.com/linnoff88-dev/arckhe-teste-3-segundos" target="_blank" rel="noopener">The kit on GitHub</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Footer">
-    <span>Teste dos 3 Segundos · an INEMA kit</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/teste-3-segundos" target="_blank" rel="noopener">GitHub</a>
+    <span>Teste dos 3 Segundos · an ARCKHÉ AI kit</span>
+    <a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-teste-3-segundos" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-teste-3-segundos" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Light theme</button>
 </div></footer>

@@ -1,10 +1,10 @@
 # Teste dos 3 Segundos: um estranho entende a sua peça?
 
-[![Teste dos 3 Segundos](guia/assets/banner.jpg)](https://inematds.github.io/teste-3-segundos/guia/)
+[![Teste dos 3 Segundos](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-teste-3-segundos/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-📖 Guia de uso: **https://inematds.github.io/teste-3-segundos/guia/** · 🛠️ [Construir do zero (PLAYBOOK)](PLAYBOOK.md)
+📖 Guia de uso: **https://linnoff88-dev.github.io/arckhe-teste-3-segundos/guia/** · 🛠️ [Construir do zero (PLAYBOOK)](PLAYBOOK.md)
 
 ## O que é
 
@@ -16,7 +16,7 @@ trabalho. Precisa de Python, FFmpeg e da assinatura do Codex ou do Claude Code (
 ## Comece pedindo à IA
 
 ```
-Leia o repositório https://github.com/inematds/teste-3-segundos (o README e a skill em skill/teste-3-segundos/SKILL.md).
+Leia o repositório https://github.com/linnoff88-dev/arckhe-teste-3-segundos (o README e a skill em skill/arckhe-teste-3-segundos/SKILL.md).
 Me explique em linguagem simples o que ele faz e o que ele não promete. Não instale nem mude nada antes do meu sim.
 Com o meu sim: baixe o kit, rode python3 -m kit pronto e peça a minha peça e a frase do que a pessoa deveria entender.
 Mostre o que o estranho entendeu, o que confundiu e o que se perdeu. Não mude a minha frase para o teste passar. Não publique nada.
@@ -35,12 +35,12 @@ Mostre o que o estranho entendeu, o que confundiu e o que se perdeu. Não mude a
 assinatura (o aplicativo sozinho não basta). O kit usa só a biblioteca padrão. Testado em Linux, com Python 3.12, em 23/12/2026.
 
 ```bash
-git clone https://github.com/inematds/teste-3-segundos && cd teste-3-segundos
+git clone https://github.com/linnoff88-dev/arckhe-teste-3-segundos && cd teste-3-segundos
 python3 -m unittest        # 20 testes com peças sintéticas; a IA é simulada e não gasta cota
 python3 -m kit pronto      # confere Python, FFmpeg e se a sua IA responde (1 pergunta curta a cada uma)
 ```
 
-Rode os comandos a partir da raiz do repositório. Skill no Claude Code: copie `skill/teste-3-segundos/` para `.claude/skills/` do projeto.
+Rode os comandos a partir da raiz do repositório. Skill no Claude Code: copie `skill/arckhe-teste-3-segundos/` para `.claude/skills/` do projeto.
 No Codex: para `~/.agents/skills/`.
 
 ## O processo, do início ao fim
@@ -79,7 +79,7 @@ duas. **Trocar o modelo:** `TESTE3S_CODEX_MODELO` e `TESTE3S_CLAUDE_MODELO`. Sem
 
 ## O exemplo (medido em 23/12/2026)
 
-14 peças do INEMA, com a lista e as frases gravadas no git antes de rodar ([amostra.py](exemplo/amostra.py)). Rodamos duas vezes
+14 peças do ARCKHÉ AI, com a lista e as frases gravadas no git antes de rodar ([amostra.py](exemplo/amostra.py)). Rodamos duas vezes
 ([1ª](exemplo/resultados/), [2ª](exemplo/resultados-2/)). O resultado de cada peça foi o mesmo nas duas; uma das 28 leituras mudou.
 
 | peça | antes | depois |
@@ -97,6 +97,6 @@ A amostra é pequena e só tem material nosso. Para refazer: `python3 -m exemplo
 
 ## Kits que combinam
 
-[Estilo Viral](https://github.com/inematds/estilo-viral): o teste nasceu lá, para a abertura do vídeo. Ele aprende o estilo que você admira e monta o vídeo inteiro.
+[Estilo Viral](https://github.com/linnoff88-dev/arckhe-estilo-viral): o teste nasceu lá, para a abertura do vídeo. Ele aprende o estilo que você admira e monta o vídeo inteiro.
 
-Grátis no [INEMA.CLUB](https://inema.club). Licença MIT.
+Grátis no [ARCKHÉ AI](https://github.com/linnoff88-dev/arckhe-teste-3-segundos). Licença MIT.

@@ -1,10 +1,10 @@
 # The 3-Second Test: Can a stranger understand your piece?
 
-[![The 3-Second Test](guia/assets/banner-en.jpg)](https://inematds.github.io/teste-3-segundos/guia/en/)
+[![The 3-Second Test](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-teste-3-segundos/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-📖 User guide **https://inematds.github.io/teste-3-segundos/guia/en/** · 🛠️ [Build from scratch (PLAYBOOK)](PLAYBOOK.en.md)
+📖 User guide **https://linnoff88-dev.github.io/arckhe-teste-3-segundos/guia/en/** · 🛠️ [Build from scratch (PLAYBOOK)](PLAYBOOK.en.md)
 
 ## What it is
 
@@ -13,7 +13,7 @@ Before you publish, find out whether someone who has never heard of you can unde
 ## Start by asking the AI
 
 ```
-Read the repository at https://github.com/inematds/teste-3-segundos (the README and the skill at skill/teste-3-segundos/SKILL.md).
+Read the repository at https://github.com/linnoff88-dev/arckhe-teste-3-segundos (the README and the skill at skill/arckhe-teste-3-segundos/SKILL.md).
 Explain in plain language what it does and what it doesn’t promise. Wait for my approval before installing or changing anything.
 Once I approve, download the kit, run python3 -m kit pronto, and ask me for my piece and a sentence describing what someone should understand.
 Show me what the stranger understood, what was confusing, and what got lost. Don’t change my sentence to make the test pass. Don’t publish anything.
@@ -32,12 +32,12 @@ The kit’s responses are in Portuguese. Translate them for me.
 **Requirements** include Python 3.10+, FFmpeg (with `ffprobe`, which you can skip if you’re only testing text), and either the `codex` or `claude` terminal CLI, already signed in with your subscription. The desktop app alone is insufficient. The kit uses only the standard library. Tested on Linux with Python 3.12 on December 23, 2026. The kit’s output is in Portuguese.
 
 ```bash
-git clone https://github.com/inematds/teste-3-segundos && cd teste-3-segundos
+git clone https://github.com/linnoff88-dev/arckhe-teste-3-segundos && cd teste-3-segundos
 python3 -m unittest        # 20 tests with synthetic samples. The AI is mocked, so the tests use no quota.
 python3 -m kit pronto      # Checks Python, FFmpeg, and whether your AI tools respond (1 short question each).
 ```
 
-Run the commands from the repository root. For Claude Code, copy `skill/teste-3-segundos/` to the project’s `.claude/skills/` directory.
+Run the commands from the repository root. For Claude Code, copy `skill/arckhe-teste-3-segundos/` to the project’s `.claude/skills/` directory.
 For Codex, copy it to `~/.agents/skills/`.
 
 ## The process from start to finish
@@ -75,7 +75,7 @@ Exit codes are `0` for `PASSOU` (PASS), `1` for `NÃO PASSOU` (FAIL), and `2` wh
 
 ## The example (measured on December 23, 2026)
 
-We tested 14 INEMA pieces. We committed the list and the sentences to git before running the test ([amostra.py](exemplo/amostra.py)). We ran it twice ([1st run](exemplo/resultados/), [2nd run](exemplo/resultados-2/)). Each piece had the same overall result in both runs. One of the 28 readings changed.
+We tested 14 ARCKHÉ AI pieces. We committed the list and the sentences to git before running the test ([amostra.py](exemplo/amostra.py)). We ran it twice ([1st run](exemplo/resultados/), [2nd run](exemplo/resultados-2/)). Each piece had the same overall result in both runs. One of the 28 readings changed.
 
 | piece | before | after |
 |---|---|---|
@@ -91,6 +91,6 @@ The Confere Link, Espera sem Você, and Cabe no Orçamento banners passed. **The
 
 ## Kits that work well together
 
-The test started in [Estilo Viral](https://github.com/inematds/estilo-viral) as a way to check a video’s opening. Estilo Viral learns the style you admire and puts together the entire video.
+The test started in [Estilo Viral](https://github.com/linnoff88-dev/estilo-viral) as a way to check a video’s opening. Estilo Viral learns the style you admire and puts together the entire video.
 
-Free on [INEMA.CLUB](https://inema.club). MIT License.
+Free on [ARCKHÉ AI](https://arckhe). MIT License.

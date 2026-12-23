@@ -38,8 +38,8 @@ kit/teste.py       the stranger, the comparison, and the before-and-after check
 kit/comum.py       starts a new chat through your subscription, with no API key or personal instructions
 kit/pronto.py      checks your machine and which AIs respond
 kit/__main__.py    the commands
-skill/teste-3-segundos/SKILL.md   step-by-step instructions for Codex or Claude Code
-exemplo/           14 INEMA pieces, with responses from both rounds
+skill/arckhe-teste-3-segundos/SKILL.md   step-by-step instructions for Codex or Claude Code
+exemplo/           14 ARCKHÉ AI pieces, with responses from both rounds
 tests/test_kit.py  20 tests that use none of your quota
 trabalho/          your tests (outside Git)
 ```
@@ -48,7 +48,7 @@ trabalho/          your tests (outside Git)
 
 ### Step 1: Download and test ⚙️
 ```bash
-git clone https://github.com/inematds/teste-3-segundos && cd teste-3-segundos
+git clone https://github.com/linnoff88-dev/arckhe-teste-3-segundos && cd teste-3-segundos
 python3 -m unittest
 python3 -m kit pronto
 ```
@@ -114,4 +114,4 @@ You run the kit whenever you have a piece to test. The JSON files you save are y
 
 - Change the first line of the stranger’s prompt to simulate your audience (“you’re a grandmother who uses her phone to talk to her family”).
 - Test your email subject line and product name with `--texto`.
-- To put together the whole video, see [Estilo Viral](https://github.com/inematds/estilo-viral).
+- To put together the whole video, see [Estilo Viral](https://github.com/linnoff88-dev/estilo-viral).

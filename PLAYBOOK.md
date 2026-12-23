@@ -35,8 +35,8 @@ kit/teste.py       o estranho, a comparação e o antes × depois
 kit/comum.py       a conversa nova pela assinatura, sem chave de API e sem instruções pessoais
 kit/pronto.py      confere a máquina e quais IAs respondem
 kit/__main__.py    os comandos
-skill/teste-3-segundos/SKILL.md   o passo a passo para o Codex ou o Claude Code
-exemplo/           14 peças do INEMA, com as respostas das duas rodadas
+skill/arckhe-teste-3-segundos/SKILL.md   o passo a passo para o Codex ou o Claude Code
+exemplo/           14 peças do ARCKHÉ AI, com as respostas das duas rodadas
 tests/test_kit.py  20 testes sem gastar cota
 trabalho/          os seus testes (fora do git)
 ```
@@ -45,7 +45,7 @@ trabalho/          os seus testes (fora do git)
 
 ### Passo 1: baixar e testar ⚙️
 ```bash
-git clone https://github.com/inematds/teste-3-segundos && cd teste-3-segundos
+git clone https://github.com/linnoff88-dev/arckhe-teste-3-segundos && cd teste-3-segundos
 python3 -m unittest
 python3 -m kit pronto
 ```
@@ -108,4 +108,4 @@ Não há nada agendado: você roda quando tem uma peça para testar. O históric
 
 - Troque a primeira linha da pergunta do estranho para simular o seu público ("você é uma avó que usa o celular para falar com a família").
 - Teste o assunto do e-mail e o nome do produto com `--texto`.
-- Para montar o vídeo inteiro, veja o [Estilo Viral](https://github.com/inematds/estilo-viral).
+- Para montar o vídeo inteiro, veja o [Estilo Viral](https://github.com/linnoff88-dev/estilo-viral).

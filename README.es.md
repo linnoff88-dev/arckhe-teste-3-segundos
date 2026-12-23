@@ -1,10 +1,10 @@
 # Prueba de los 3 Segundos: ¿alguien que no te conoce entiende tu pieza?
 
-[![Prueba de los 3 Segundos](guia/assets/banner-es.jpg)](https://inematds.github.io/teste-3-segundos/guia/es/)
+[![Prueba de los 3 Segundos](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-teste-3-segundos/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-📖 Guía de uso **https://inematds.github.io/teste-3-segundos/guia/es/** · 🛠️ [Construir desde cero (PLAYBOOK)](PLAYBOOK.es.md)
+📖 Guía de uso **https://linnoff88-dev.github.io/arckhe-teste-3-segundos/guia/es/** · 🛠️ [Construir desde cero (PLAYBOOK)](PLAYBOOK.es.md)
 
 ## Qué es
 
@@ -14,7 +14,7 @@ volantes, la parte superior de una página y textos. En una conversación nueva,
 ## Empieza por pedirle a la IA
 
 ```
-Lee el repositorio https://github.com/inematds/teste-3-segundos (el README y la skill en skill/teste-3-segundos/SKILL.md).
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-teste-3-segundos (el README y la skill en skill/arckhe-teste-3-segundos/SKILL.md).
 Explícame en palabras sencillas qué hace y qué no promete. No instales ni cambies nada hasta que te dé el visto bueno.
 Cuando te dé el visto bueno, descarga el kit, ejecuta python3 -m kit pronto y pídeme mi pieza y la frase que expresa lo que la persona debería entender.
 Las respuestas del kit están en portugués. Tradúcelas al español para mí.
@@ -33,12 +33,12 @@ Muéstrame qué entendió la persona que no me conoce, qué la confundió y qué
 **Necesitas** Python 3.10+, FFmpeg (con `ffprobe`, salvo para la prueba de texto) y `codex` o `claude` en la terminal, con la sesión de tu suscripción ya iniciada (la aplicación por sí sola no basta). El kit solo usa la biblioteca estándar. Se probó en Linux con Python 3.12 el 23/12/2026. Las salidas del kit están en portugués.
 
 ```bash
-git clone https://github.com/inematds/teste-3-segundos && cd teste-3-segundos
+git clone https://github.com/linnoff88-dev/arckhe-teste-3-segundos && cd teste-3-segundos
 python3 -m unittest        # 20 pruebas con piezas sintéticas. La IA se simula y no consume cuota
 python3 -m kit pronto      # verifica Python, FFmpeg y si tu IA responde (1 pregunta corta para cada una)
 ```
 
-Ejecuta los comandos desde la raíz del repositorio. Para usar la skill en Claude Code, copia `skill/teste-3-segundos/` a `.claude/skills/` en el proyecto.
+Ejecuta los comandos desde la raíz del repositorio. Para usar la skill en Claude Code, copia `skill/arckhe-teste-3-segundos/` a `.claude/skills/` en el proyecto.
 Para Codex, cópiala a `~/.agents/skills/`.
 
 ## El proceso, de principio a fin
@@ -76,7 +76,7 @@ Los códigos de salida son `0` para PASSOU (PASÓ) · `1` para NÃO PASSOU (NO P
 
 ## El ejemplo (medido el 23/12/2026)
 
-Se probaron 14 piezas de INEMA. La lista y las frases se guardaron en git antes de ejecutar la prueba ([amostra.py](exemplo/amostra.py)). Hicimos dos rondas
+Se probaron 14 piezas de ARCKHÉ AI. La lista y las frases se guardaron en git antes de ejecutar la prueba ([amostra.py](exemplo/amostra.py)). Hicimos dos rondas
 ([1.ª](exemplo/resultados/), [2.ª](exemplo/resultados-2/)). Cada pieza obtuvo el mismo resultado en ambas rondas, aunque una de las 28 lecturas cambió.
 
 | pieza | antes | después |
@@ -94,6 +94,6 @@ La muestra es pequeña y solo incluye material nuestro. Para repetir la prueba, 
 
 ## Kits que se complementan
 
-La prueba nació en [Estilo Viral](https://github.com/inematds/estilo-viral) para evaluar el inicio del video. Ese kit aprende el estilo que admiras y arma el video completo.
+La prueba nació en [Estilo Viral](https://github.com/linnoff88-dev/estilo-viral) para evaluar el inicio del video. Ese kit aprende el estilo que admiras y arma el video completo.
 
-Gratis en [INEMA.CLUB](https://inema.club). Licencia MIT.
+Gratis en [ARCKHÉ AI](https://arckhe). Licencia MIT.
